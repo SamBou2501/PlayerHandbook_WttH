@@ -14,8 +14,9 @@ Welcome to **Wider Than The Hem**! This is my (Samuel) homebrew cosmic horror ca
 - **Hope and perseverance**: While things seem bad, and get worse, the PCs are still actively helping and see how it is helping
 - some **Absurdity and light-heartedness** (this is still a tabletop RPG)
 
-## _General gameplay vibes_
+## General gameplay vibes
 
 - **Combat**: lots of beating up monsters and corrupted things (but ultimately up to you)
 - **Investigating**: LOTS of piecing together information and following leads/clues
 - **Planning**: a fair amount of planning your next moves with available information. (You can go ‘flying by the seat of your pants’ if you wish though, you may just miss stuff)
+- **Gaining allies:** Especially in later arcs, getting allies and empowering your party will be a huge part of preparing for the 'final showdown'

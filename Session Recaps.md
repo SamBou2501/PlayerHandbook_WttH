@@ -12,4 +12,8 @@ Also denotes important information that was discovered/found in each session.
 
 [[Session 4 recap]]
 
-[[(Next Session) Session 5 Recap]]
+[[Session 5 Recap]]
+
+[[Session 6 recap]]
+
+[[Session 7 recap]]

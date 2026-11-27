@@ -1,3 +1,9 @@
+---
+aliases:
+  - Dancer
+tags:
+  - Player
+---
 > [!info] Played by Sean
 
 A Human Swashbuckler with the visible traits of a Wayang. He is a very charismatic, flamboyant dude who is very confident and outgoing until someone comments on his performance and his anxiety/nervousness takes over. He had a major falling out with his tribe

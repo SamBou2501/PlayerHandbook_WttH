@@ -7,8 +7,8 @@
 
 ---
 
-*The below were found by a lovely old gnome archivist at the Arcanarium. Ivan and Artemis both went there in {Session 4} to dig up what they could in the downtime waiting to talk to Lilania.*
-### Found inside the Arcanarium archives 
+*The below were found by a lovely old gnome archivist at the Arcanamirium. Ivan and Artemis both went there in {Session 4} to dig up what they could in the downtime waiting to talk to Lilania.*
+### Found inside the Arcanamirium archives 
 - **A deed that was corrected**
 	- *Confirms he definitely existed in 4495, which matches his identification*![[Pasted image 20261001164238.png]]
 - **Another sighting of Erwieyn** Ornella Vestris' letter to her sister (mentions seeing Erwieyn) from 4495. 

@@ -1,3 +1,9 @@
+---
+aliases:
+  - Hai
+tags:
+  - Player
+---
 >[!info] Played by Iain. Has left this campaign for now.
 
 Hai is a Human Fleshwarp waste walker Oracle child. He was born in the cage, with his family, who were all being experimented on. He and his family managed somehow to escape ,  and ever since he grew up with his family on the run. He escaped with his family but as they all eventually passed away, their faces were stitched to him as he was their biggest hope. He found his way to Absalom after wandering the Tyrant's grasp wastes with his ancestors speaking to him and urging him to go there (he needed food). 

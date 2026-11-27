@@ -1,4 +1,10 @@
->[!info] Played by Carley. Yaoguai - [https://2e.aonprd.com/Ancestries.aspx?ID=93](https://2e.aonprd.com/Ancestries.aspx?ID=93)
+---
+aliases:
+  - Artemis
+tags:
+  - Player
+---
+>[!info] Played by Carly.  
 
 A naive yaoguai that was a helmet which belonged to (supposedly) an important historical general from Tian Xia. She is a Commander named Artemis Heartly. The tomb she was residing in was raided and was donated back to this academy as a gift many years later. She was put in an enchanted display shelf and slumbered for many years; until at some point she awoke and transformed behind the glass. A flabbergasted janitor found her stuck behind the glass, newly awakened “WHAT? HOW did you get past the warded glass?? GUARDS!”
 
@@ -11,7 +17,7 @@ She then gained a scholarship at the academy and began studying military tactics
 
 ---
 
-**Carley’s descriptions:**
+**Carly’s descriptions:**
 
 - Residual emotional energy in the hat. The emotional idea of who the person USED to be is what Carly draws upon to not be so scared. 
 - Carly’s projecting “the power is within you all along” to someone else (lol love it)

@@ -1,3 +1,9 @@
+---
+tags:
+  - Player
+aliases:
+  - Jasper
+---
 >[!info] Played by matt. Left campaign for now.
 
 Human, who is 50 
@@ -15,7 +21,6 @@ he has been investigating his curse for ages and trying to find out why his curs
 
 (necromancy isnt illegal especially in absalom, but basically any way you can get a body is)
 
---
 
 ### Living arrangements 
 He doesnt bother locking his door

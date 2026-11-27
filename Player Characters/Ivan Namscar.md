@@ -1,3 +1,9 @@
+---
+aliases:
+  - Ivan
+tags:
+  - Player
+---
 >[!info] Played by Victor
 
 Ivan is a Haunted Fletching Eldritch archer ranger. He is low on Vitamin D, and fell unconscious after a scouting mission. He got lost in a forest and fell down for a long while.

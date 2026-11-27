@@ -5,7 +5,7 @@
 *Note: Only a few of the robes found on the cultists looked like this - Feldars was the 'most hemless'.* 
 
 ## Feldars research book![[Pasted image 20261002164901.png|94]]
-Was owned and used by Feldar Re'tret - the half elf sewer cultist leader. Was looked through properly by Artemis, Ivan and Jasper during the downtime of waiting for Lilania to meet them at The Starstone brew. 
+Was owned and used by Feldar Re'tret - the tan elf sewer cultist leader. Was looked through properly by Artemis, Ivan and Jasper during the downtime of waiting for Lilania to meet them at The Starstone brew. 
 
 Here are the most notable pages of the book:
 ![[Pasted image 20261002164657.png|339]]![[Pasted image 20261002165036.png|286]]
